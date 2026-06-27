@@ -6,11 +6,11 @@ Netflix UI Clone is a responsive front-end web application developed using **HTM
 
 
 ##  Live website link 
-https://chaitra317.github.io/netflix-clone/
+https://chaitra3170.github.io/netflix-clone/
 
 ##  Repository
 
-https://github.com/Chaitra317/netflix-clone
+https://github.com/Chaitra3170/netflix-clone
 
 ## ✨ Features
 
